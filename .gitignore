@@ -1,3 +1,6 @@
 .DS_Store
 .build/
 .swiftpm/
+# ShipDock local docs and release assets
+/SHIPDOCK-CLI.md
+/release/
